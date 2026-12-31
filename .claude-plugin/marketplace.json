@@ -1,0 +1,15 @@
+{
+  "name": "salesjobs-now",
+  "description": "SalesJobs.Now's plugin: live employer-sourced sales jobs, posted base salary and OTE bands, 2027 US quota benchmarks, and commission calculators.",
+  "owner": {
+    "name": "SalesJobs.Now",
+    "email": "hello@salesjobs.now"
+  },
+  "plugins": [
+    {
+      "name": "salesjobs-now",
+      "source": "./",
+      "description": "Search live employer-sourced sales jobs, inspect posted base/OTE bands, benchmark 2027 US sales offers and quotas, and find US sales internships. Free, keyless, read-only MCP."
+    }
+  ]
+}
