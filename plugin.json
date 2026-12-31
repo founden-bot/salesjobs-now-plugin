@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "salesjobs-now",
+  "version": "1.0.0",
+  "description": "Search live employer-sourced sales jobs (AE, Enterprise AE, SDR/BDR, Solutions Engineer, CSM, Sales Leadership, internships) with employer-posted base salary and OTE bands, 2027 US quota benchmarks, and interactive OTE/commission calculators. Free, keyless, read-only MCP.",
+  "author": {
+    "name": "SalesJobs.Now",
+    "email": "hello@salesjobs.now",
+    "url": "https://salesjobs.now"
+  },
+  "homepage": "https://salesjobs.now/data#mcp",
+  "repository": "https://github.com/founden-bot/salesjobs-now-plugin",
+  "license": "MIT",
+  "keywords": [
+    "sales-jobs",
+    "account-executive",
+    "enterprise-ae",
+    "sdr",
+    "bdr",
+    "sales-engineer",
+    "ote",
+    "sales-compensation",
+    "sales-quotas",
+    "commission-calculator",
+    "sales-internships",
+    "b2b-saas",
+    "mcp",
+    "grok",
+    "cursor"
+  ]
+}
