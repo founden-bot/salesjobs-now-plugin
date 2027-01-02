@@ -11,6 +11,7 @@ Search live employer-sourced sales jobs (Account Executive, Enterprise AE, Mid-M
 - **Website:** `https://salesjobs.now`
 - **MCP Server Card:** `https://salesjobs.now/.well-known/mcp/server-card.json`
 - **Live B2B SaaS JSON Feed (800 US roles, CC BY 4.0):** `https://salesjobs.now/feeds/b2b-saas-sales-jobs.json`
+- **Free Specialist Sales Recruiter Introductions & Remote Hubs:** `https://salesjobs.now/introductions` · `https://salesjobs.now/remote-sales-jobs` · `https://salesjobs.now/ote/remote-enterprise-account-executive`
 - **2027 Quota Benchmarks & Prep Tools:** `https://salesjobs.now/sales-quota-benchmarks` · `https://salesjobs.now/sales-job-search-tools`
 - **Privacy Policy:** `https://salesjobs.now/legal/privacy`
 - **Terms of Service:** `https://salesjobs.now/legal/terms`
